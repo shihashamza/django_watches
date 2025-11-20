@@ -1,0 +1,62 @@
+{% include "base.html" %}
+
+{% load static %}
+
+{% block content %}
+<style>
+  body {
+    background-color: #000;
+    color: #fff;
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 50px 20px;
+  }
+
+  .content-container {
+    max-width: 900px;
+    margin: auto;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid gold;
+    border-radius: 20px;
+    padding: 40px;
+    box-shadow: 0 0 20px rgba(255, 215, 0, 0.3);
+    text-align: center;
+  }
+
+  h2 {
+    font-size: 20px;
+    line-height: 1.8;
+    color: #f0f0f0;
+  }
+
+  .highlight {
+    color: gold;
+    font-weight: 600;
+  }
+
+  @media (max-width: 768px) {
+    .content-container {
+      padding: 25px;
+    }
+
+    h2 {
+      font-size: 18px;
+    }
+  }
+</style>
+<div class="content-container">
+  <h2>
+    <span class="highlight">Jacob & Co.</span> is a luxury American jewelry and watch brand, renowned for creating 
+    highly complex, innovative, and visually spectacular timepieces that often blend 
+    <span class="highlight">haute horlogerie</span> with opulent gem-setting.<br><br>
+
+    The brand is known for its fearless creativity and unique, often limited-edition, 
+    designs that push the boundaries of traditional watchmaking. <br><br>
+
+    <span class="highlight">Key Details:</span><br>
+    Founded: <span class="highlight">1986</span> by <span class="highlight">Jacob Arabo</span> in New York City as a jewelry business.<br>
+    The company expanded into watches in the early 2000s, establishing a Swiss watchmaking arm in 
+    <span class="highlight">Geneva in 2007.</span>
+  </h2>
+</div>
+{% endblock %}

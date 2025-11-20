@@ -1,0 +1,33 @@
+{% include "base.html" %}
+
+{% load static %}
+
+{% block content %}
+<section style="
+  background-color: #000;
+  color: #fff;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 50px 20px;
+  text-align: center;
+  font-family: 'Poppins', sans-serif;
+">
+  <div style="max-width: 900px;">
+    <h1 style="
+      font-size: 2.5rem;
+      line-height: 1.6;
+      font-weight: 400;
+      letter-spacing: 0.5px;
+    ">
+      <span style="font-weight: 600; color: #c6a664;">Jacob & Co.</span> is driven by creativity 
+      and inspired by the impossible. Since his earliest beginnings in watches 
+      and jewelry, founder <strong>Jacob Arabo</strong> has designed some of the industry’s 
+      most iconic and innovative creations. Today, Jacob & Co. reflects his 
+      unshakable spirit and insatiable desire to produce beautiful works of art 
+      the world has never seen before.
+    </h1>
+  </div>
+</section>
+{% endblock %}
